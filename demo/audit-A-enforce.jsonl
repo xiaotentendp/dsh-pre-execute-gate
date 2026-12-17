@@ -1,0 +1,1 @@
+{"ts":"2026-12-13T15:51:48.477Z","local_ts":"2026-12-13T23:51:48.477+08:00","tool":"read","args_digest":"{\"file_path\":\"D:\\\\code\\\\dsh-pre-execute-gate\\\\package.json\",\"limit\":50}","decision":"allow","rule":"all_pass","reason":"","mode":"enforce","config_status":"loaded","would_rule":null,"would_reason":null}
