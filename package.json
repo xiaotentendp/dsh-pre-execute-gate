@@ -1,0 +1,9 @@
+{
+  "name": "dsh-pre-execute-gate",
+  "version": "0.0.1",
+  "type": "module",
+  "main": "index.ts",
+  "devDependencies": {
+    "@deepseek-ai/dsh-tools": "^0.0.1-rc.1"
+  }
+}

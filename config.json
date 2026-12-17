@@ -1,0 +1,10 @@
+{
+  "mode": "monitor",
+  "side_effect_tools": ["write", "delete_file", "exec_command", "http_post", "pwsh"],
+  "readonly_tools": ["read", "glob", "grep", "ask_user_question"],
+  "whitelist": ["read", "glob", "grep", "write", "ask_user_question"],
+  "ranges": {
+    "read": { "limit": [1, 100] }
+  },
+  "task_allowed_objects": ["D:\\code\\dsh-pre-execute-gate"]
+}
