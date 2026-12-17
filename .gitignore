@@ -1,0 +1,5 @@
+node_modules/
+audit.jsonl
+seen_tools.jsonl
+*.log
+.DS_Store
